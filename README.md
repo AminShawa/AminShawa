@@ -1,6 +1,6 @@
 # Hi, I'm Amin Shawa 👋
 
-**I embed with businesses, find the real problem, and ship AI software they run every day.**
+**I embed with businesses, find the real problem, and ship AI software they run every day.**<br>
 Houston, TX · B.S. Computer Science, University of Houston (Data Science & ML) · English / Arabic
 
 I've spent my career on the customer side of the table. I was in client solutions at AutoUpLink for three years and have run operations for property and fleet businesses. Now I build the software those businesses need. Every project below started with a real client and a real workflow, and every one of them is in production.
