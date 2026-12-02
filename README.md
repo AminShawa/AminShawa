@@ -45,9 +45,9 @@ B2B platform that manages vehicle inventory and the photo-servicing workflow for
 
 ### 🛠️ Toolbox
 
-**Languages:** Python · TypeScript/JavaScript · SQL
-**AI:** Claude API · agentic workflows · human-in-the-loop design · TensorFlow · scikit-learn
-**Web & data:** React · Django/DRF · Supabase/PostgreSQL · REST APIs · SFTP/data ingestion
+**Languages:** Python · TypeScript/JavaScript · SQL<br>
+**AI:** Claude API · agentic workflows · human-in-the-loop design · TensorFlow · scikit-learn<br>
+**Web & data:** React · Django/DRF · Supabase/PostgreSQL · REST APIs · SFTP/data ingestion<br>
 **Cloud & tools:** AWS (Solutions Architect in progress) · Docker · Git · Stripe
 
 ### 📜 Certifications
